@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Flow Plumbing | Professional Plumbing Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Outfit', sans-serif; }
+        .bg-royal-indigo { background-color: #312e83; }
+        .text-royal-indigo { color: #312e83; }
+        .border-royal-indigo { border-color: #312e83; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="bg-royal-indigo p-2 rounded-lg">
+                        <i class="fas fa-droplet text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold tracking-tight text-slate-800">Elite<span class="text-royal-indigo">Flow</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                    <a href="#home" class="hover:text-royal-indigo transition-colors">Home</a>
+                    <a href="#services" class="hover:text-royal-indigo transition-colors">Services</a>
+                    <a href="#about" class="hover:text-royal-indigo transition-colors">About</a>
+                    <a href="#portfolio" class="hover:text-royal-indigo transition-colors">Work</a>
+                    <a href="#contact" class="bg-royal-indigo text-white px-5 py-2 rounded-full hover:bg-indigo-900 transition-all shadow-lg shadow-indigo-200">Get a Quote</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-slate-600 text-2xl"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-indigo-50 rounded-bl-[100px] hidden lg:block"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="inline-block px-4 py-1 rounded-full bg-indigo-100 text-royal-indigo text-sm font-semibold mb-6">Certified Master Plumbers</span>
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight text-slate-900 mb-6">
+                        Expert Plumbing <br><span class="text-royal-indigo">For Your Peace</span> of Mind.
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-10 max-w-lg leading-relaxed">
+                        From emergency leak repairs to full home renovations, we provide precision plumbing services with a guarantee of quality and reliability.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="px-8 py-4 bg-royal-indigo text-white rounded-xl font-bold text-center hover:bg-indigo-900 transition-all shadow-xl shadow-indigo-200">
+                            Book Now
+                        </a>
+                        <a href="#services" class="px-8 py-4 bg-white text-slate-700 border border-slate-200 rounded-xl font-bold text-center hover:bg-slate-50 transition-all">
+                            Our Services
+                        </a>
+                    </div>
+                    <div class="mt-12 flex items-center gap-6 text-slate-500">
+                        <div class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> 24/7 Emergency</div>
+                        <div class="flex items-center gap-2"><i class="fas fa-check-circle text-green-500"></i> Licensed & Insured</div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800" alt="Plumbing Tools" class="rounded-3xl shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block border border-slate-100">
+                        <div class="flex items-center gap-4">
+                            <div class="flex -space-x-3">
+                                <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=1" alt="User">
+                                <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=2" alt="User">
+                                <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=3" alt="User">
+                            </div>
+                            <p class="text-sm font-medium text-slate-600">500+ Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-5xl font-bold text-slate-900 mb-4">Our Specialized Services</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">We handle everything from the smallest drip to the largest industrial installation with the same level of precision.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-8 rounded-3xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-2xl hover:border-royal-indigo transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-sm mb-6 group-hover:bg-royal-indigo transition-colors">
+                        <i class="fas fa-wrench text-royal-indigo text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">General Repairs</h3>
+                    <p class="text-slate-600 leading-relaxed">Fast and efficient repair of leaking pipes, faucets, and toilets to prevent water damage.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-8 rounded-3xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-2xl hover:border-royal-indigo transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-sm mb-6 group-hover:bg-royal-indigo transition-colors">
+                        <i class="fas fa-fire text-royal-indigo text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Water Heaters</h3>
+                    <p class="text-slate-600 leading-relaxed">Installation and maintenance of tankless and traditional water heaters for constant warmth.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-8 rounded-3xl border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-2xl hover:border-royal-indigo transition-all group">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-sm mb-6 group-hover:bg-royal-indigo transition-colors">
+                        <i class="fas fa-shield-virus text-royal-indigo text-2xl group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Drain Cleaning</h3>
+                    <p class="text-slate-600 leading-relaxed">Professional hydro-jetting and drain cleaning to clear the toughest clogs instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <img src="https://picsum.photos/seed/plumbingteam/800/600" alt="Our Team" class="rounded-3xl shadow-xl">
+                    <div class="absolute -top-4 -right-4 bg-royal-indigo text-white p-6 rounded-2xl hidden md:block">
+                        <span class="text-3xl font-bold">15+</span><br>Years Experience
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl lg:text-5xl font-bold text-slate-900 mb-6">Why Choose Elite Flow?</h2>
+                    <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+                        We aren't just plumbers; we are problem solvers. Our team is dedicated to providing transparent pricing, punctual arrivals, and a clean workspace. We treat your home as if it were our own.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <i class="fas fa-circle-check text-royal-indigo"></i> Up-front transparent pricing
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <i class="fas fa-circle-check text-royal-indigo"></i> Guaranteed workmanship
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <i class="fas fa-circle-check text-royal-indigo"></i> Fully licensed and bonded experts
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-5xl font-bold text-slate-900 mb-4">Our Recent Work</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">A glimpse into the quality and precision we bring to every project.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative overflow-hidden rounded-3xl h-64">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-royal-indigo/80 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-white font-bold">Kitchen Remodel</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-3xl h-64">
+                    <img src="https://picsum.photos/seed/kitchenplumbing/600/600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-royal-indigo/80 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-white font-bold">Industrial Piping</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-3xl h-64">
+                    <img src="https://picsum.photos/seed/industrialplumbing/600/600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-royal-indigo/80 to-transparent flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-white font-bold">Luxury Bathroom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-slate-900 text-white overflow-hidden relative">
+        <div class="absolute top-0 left-0 w-64 h-64 bg-indigo-600/20 blur-3xl rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl lg:text-6xl font-bold mb-8">Ready to fix <br><span class="text-indigo-400">your leaks?</span></h2>
+                    <p class="text-slate-400 text-lg mb-12 max-w-md">
+                        Fill out the form and we'll get back to you within 2 hours. For emergencies, please call us directly.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 bg-indigo-500/20 rounded-full flex items-center justify-center text-indigo-400">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <span class="text-xl font-medium">(555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 bg-indigo-500/20 rounded-full flex items-center justify-center text-indigo-400">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span class="text-xl font-medium">hello@eliteflow.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl text-slate-900 shadow-2xl">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-600 mb-2">Name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-600 mb-2">Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all" placeholder="(555) 000-0000">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-600 mb-2">Service Needed</label>
+                            <select class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all">
+                                <option>Emergency Leak</option>
+                                <option>Installation</option>
+                                <option>Maintenance</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-600 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all" placeholder="Tell us about your problem..."></textarea>
+                        </div>
+                        <button class="w-full py-4 bg-royal-indigo text-white rounded-xl font-bold hover:bg-indigo-900 transition-all shadow-lg shadow-indigo-200">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-slate-900 border-t border-slate-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="bg-royal-indigo p-2 rounded-lg">
+                    <i class="fas fa-droplet text-white text-sm"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tight">Elite<span class="text-indigo-400">Flow</span></span>
+            </div>
+            <p class="text-slate-500 text-sm">© 2024 Elite Flow Plumbing Services. All rights reserved.</p>
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-indigo-600 transition-colors"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-indigo-600 transition-colors"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-indigo-600 transition-colors"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
